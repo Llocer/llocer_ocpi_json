@@ -2,7 +2,7 @@
   "type": "object",
   "properties": {
     "profile_type": {
-    	"$ref": "profile_type"
+    	"$ref": "profile_type#"
     },
     "departure_time": {
       "$ref": "timestamp#"

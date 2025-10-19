@@ -7,6 +7,9 @@
                 "incl_vat": {
               		"type": "number"
             	}
-            }
+            },
+            "required":[
+                  "excl_vat"
+            ]
 }
  

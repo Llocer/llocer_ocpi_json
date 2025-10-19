@@ -5,10 +5,10 @@
   ],
   "properties": {
       "country_code": {
-    	"$ref": "country_code"
+    	"$ref": "country_code#"
     },
     "party_id": {
-    	"$ref": "party_id"
+    	"$ref": "party_id#"
     },
     "id": {
       "type": "string",
@@ -25,11 +25,11 @@
       "type": "number"
     },
     "cdr_token": {
-		"$ref": "cdr_token"
+		"$ref": "cdr_token#"
     },
     "auth_method": {
       "type": "string",
-	  "$ref": "auth_method"
+	  "$ref": "auth_method#"
     },
     "auth_reference": {
       "type": "string",
@@ -74,9 +74,13 @@
       }
     },
     "total_cost": {
-      "type": [
-        "number",
-        "null"
+        "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "price#"
+        }
       ]
     },
     "status": {
@@ -93,5 +97,20 @@
       "$ref": "timestamp#"
     }
   },
+  "required":[
+    "country_code",
+    "party_id",
+    "id",
+    "start_date_time",
+    "kwh",
+    "cdr_token",
+    "auth_method",
+    "location_id",
+    "evse_uid",
+    "connector_id",
+    "currency",
+    "status",
+    "last_updated"
+  ],
   "additionalProperties": false
 }

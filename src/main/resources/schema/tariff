@@ -5,10 +5,10 @@
   ],
   "properties": {
     "country_code": {
-    	"$ref": "country_code"
+    	"$ref": "country_code#"
     },
     "party_id": {
-    	"$ref": "party_id"
+    	"$ref": "party_id#"
     },
     "id": {
       "type": "string",
@@ -47,10 +47,10 @@
       "format": "uri"
     },
     "min_price": {
-    	"$ref": "price"
+    	"$ref": "price#"
     },
     "max_price": {
-    	"$ref": "price"
+    	"$ref": "price#"
     },
     "elements": {
       "type": "array",
@@ -80,6 +80,8 @@
     }
   },
   "required": [
+    "country_code",
+    "party_id",
     "id",
     "currency",
     "elements",

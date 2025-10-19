@@ -12,6 +12,10 @@
       "name": {
         "$ref": "display_text#"
       }
-    }
+    },
+    "required":[
+      "latitude",
+      "longitude"
+    ]
   }
 }

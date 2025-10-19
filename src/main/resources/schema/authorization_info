@@ -26,5 +26,9 @@
       "$ref": "display_text#"
     }
   },
+  "required":[
+    "allowed",
+    "token"
+  ],
   "additionalProperties": false
 }

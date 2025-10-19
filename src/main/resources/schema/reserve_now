@@ -6,7 +6,7 @@
       "format": "uri"
     },
     "token": {
-		"$ref": "token"
+		"$ref": "token#"
     },
     "expiry_date": {
       "$ref": "timestamp#"
@@ -32,5 +32,12 @@
         "maxLength": 36
     }
   },
+  "required":[
+    "response_url",
+    "token",
+    "expiry_date",
+    "reservation_id",
+    "location_id"
+  ],
   "additionalProperties": false
 }

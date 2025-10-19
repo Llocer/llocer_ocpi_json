@@ -11,7 +11,7 @@
         "type": "object",
         "properties": {
           "type": {
-          	"$ref": "cdr_dimension_type"
+          	"$ref": "cdr_dimension_type#"
           },
           "volume": {
             "type": "number"
@@ -25,7 +25,12 @@
       }
     },
     "tariff_id": {
-      "type": "string"
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength":1,
+      "maxLength":36
     }
   },
   "required": [

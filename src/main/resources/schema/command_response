@@ -5,17 +5,21 @@
       "type": "string",
       "enum": [
       	"NOT_SUPPORTED",
-		"REJECTED",
-		"ACCEPTED",
-		"UNKNOWN_SESSION"
+        "REJECTED",
+        "ACCEPTED",
+        "UNKNOWN_SESSION"
       ]
     },
     "timeout": {
 		"type": "integer"
     },
     "message": {
-      "$ref": "display_text"
+      "$ref": "display_text#"
     }
   },
+  "required":[
+    "result",
+    "timeout"
+  ],
   "additionalProperties": false
 }

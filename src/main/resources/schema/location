@@ -5,23 +5,26 @@
   ],
   "properties": {
     "country_code": {
-    	"$ref": "country_code"
+    	"$ref": "country_code#"
     },
     "party_id": {
-    	"$ref": "party_id"
+    	"$ref": "party_id#"
     },
     "id": {
       "type": "string",
       "minLength": 1,
-      "maxLength": 39
+      "maxLength": 36
     },
     "publish": {
       "type": "boolean"
     },
     "publish_allowed_to": {
-      "type": "array",
+      "type": [
+        "array",
+        "null"
+      ],
       "items": {
-        "$ref": "publish_token"
+        "$ref": "publish_token#"
       }
     },
     "name": {
@@ -43,7 +46,10 @@
       "maxLength": 45
     },
     "postal_code": {
-      "type": "string",
+      "type": [
+        "string",
+        "null"
+      ],
       "minLength": 1,
       "maxLength": 10
     },
@@ -58,7 +64,7 @@
       "maxLength": 3
     },
     "coordinates": {
-      "$ref": "geo_location"
+      "$ref": "geo_location#"
     },
     "related_locations": {
       "oneOf": [
@@ -67,6 +73,24 @@
         },
         {
           "$ref": "related_locations#"
+        }
+      ]
+    },
+    "parking_type":{
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type":"string",
+          "enum":[
+             "ALONG_MOTORWAY",
+             "PARKING_GARAGE",
+             "PARKING_LOT",
+            "ON_DRIVEWAY",
+            "ON_STREET",
+            "UNDERGROUND_GARAGE"
+          ]
         }
       ]
     },
@@ -174,5 +198,17 @@
       "$ref": "timestamp#"
     }
   },
+  "required":[
+    "country_code",
+    "party_id",
+    "id",
+    "publish",
+    "address",
+    "city",
+    "country",
+    "coordinates",
+    "time_zone",
+    "last_updated"
+  ],
   "additionalProperties": false
 }

@@ -10,25 +10,39 @@
 		"type": "integer"
 	},
 	"public_key": {
-		"type": "string"
+		"type": "string",
+		"minLength":1,
+		"maxLength":512
 	},
 	"signed_values": {
 	  "type": "array",
       "minItems": 1,
       "items": {
-		"nature": {
-			"type": "string"
-		},      
-		"plain_data": {
-			"type": "string"
-		},      
-		"signed_data": {
-			"type": "string"
-		}      
+		"type":"object",
+		"properties":{
+			"nature": {
+				"type": "string"
+			},      
+			"plain_data": {
+				"type": "string"
+			},      
+			"signed_data": {
+				"type": "string"
+			}     
+		},
+		"required":[
+			"nature",
+			"plain_data",
+			"signed_data"
+		] 
       }
 	},
 	"url": {
 		"type": "string"
 	}
-  }
+  },
+  "required":[
+	"encoding_method",
+	"signed_values"
+  ]
 }

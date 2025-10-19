@@ -8,5 +8,9 @@
       "$ref": "longitude#"
     }
   },
+  "required":[
+    "latitude",
+    "longitude"
+  ],
   "additionalProperties": false
 }
