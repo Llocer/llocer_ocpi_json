@@ -6,7 +6,7 @@
       "maxLength": 36
     },
     "type": {
-      "$ref": "token_type"
+      "$ref": "token_type#"
     },
     "visual_number": {
       "type": "string",
@@ -22,7 +22,6 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 36
-    }
-  },
+    },
   "additionalProperties": false
 }

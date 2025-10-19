@@ -5,15 +5,15 @@
   ],
   "properties": {
       "country_code": {
-    	"$ref": "country_code"
+    	"$ref": "country_code#"
     },
     "party_id": {
-    	"$ref": "party_id"
+    	"$ref": "party_id#"
     },
     "id": {
       "type": "string",
       "minLength": 1,
-      "max_length": 36
+      "max_length": 39
     },
     "start_date_time": {
       "$ref": "timestamp#"
@@ -27,11 +27,11 @@
       "maxLength": 36
     },
     "cdr_token": {
-		"$ref": "cdr_token"
+		"$ref": "cdr_token#"
     },
     "auth_method": {
       "type": "string",
-	  "$ref": "auth_method"
+	  "$ref": "auth_method#"
     },
     "authorization_reference": {
       "type": "string",
@@ -81,25 +81,25 @@
       }
     },
     "signed_data": {
-        "$ref": "signed_data"
+        "$ref": "signed_data#"
     },
     "total_cost": {
-      "type": "number"
+      "$ref":"price#"
     },
     "total_fixed_cost": {
-      "type": "number"
+      "$ref":"price#"
     },
     "total_energy": {
       "type": "number"
     },
     "total_energy_cost": {
-      "type": "number"
+       "$ref":"price#"
     },
     "total_time": {
       "type": "number"
     },
     "total_time_cost": {
-      "type": "number"
+      "$ref":"price#"
     },
     "total_parking_time": {
       "type": [
@@ -108,10 +108,10 @@
       ]
     },
     "total_parking_cost": {
-      "type": "number"
+      "$ref":"price#"
     },
     "total_reservation_cost": {
-      "type": "number"
+      "$ref":"price#"
     },
     "remark": {
       "type": [
@@ -121,14 +121,18 @@
       "minLength": 1,
       "maxLength": 255
     },
-    "invoke_reference_id": {
-      "type": "string"
+    "invoice_reference_id": {
+      "type": "string",
+      "minLength":1,
+      "maxLength":39
     },
     "credit": {
       "type": "boolean"
     },
     "credit_reference_id": {
-      "type": "string"
+      "type": "string",
+      "minLength":1,
+      "maxLength":39
     },
     "home_charging_compensation": {
       "type": "boolean"
@@ -138,12 +142,14 @@
     }
   },
   "required": [
+    "country_code",
+    "party_id",
     "id",
     "start_date_time",
-    "stop_date_time",
-    "auth_id",
+    "end_date_time",
+    "cdr_token",
     "auth_method",
-    "location",
+    "cdr_location",
     "currency",
     "charging_periods",
     "total_cost",

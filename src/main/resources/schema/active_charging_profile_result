@@ -9,7 +9,7 @@
 		"UNKNOWN" 
 		]
     },
-    "active_charging_profile": {
+    "profile": {
       "type": "object",
       "properties": {
     	"start_date_time": {

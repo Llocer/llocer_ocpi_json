@@ -2,10 +2,10 @@
   "type": "object",
   "properties": {
     "country_code": {
-    	"$ref": "country_code"
+    	"$ref": "country_code#"
     },
     "party_id": {
-    	"$ref": "party_id"
+    	"$ref": "party_id#"
     },
     "role": {
         "$ref": "role#"
@@ -27,6 +27,7 @@
     "party_id",
     "country_code",
     "role",
-    "status"
+    "status",
+    "last_updated"
   ]
 }

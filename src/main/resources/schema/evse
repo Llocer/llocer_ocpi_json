@@ -4,7 +4,7 @@
     "uid": {
       "type": "string",
       "minLength": 1,
-      "maxLength": 39
+      "maxLength": 36
     },
     "evse_id": {
       "type": [
@@ -115,5 +115,10 @@
       "$ref": "timestamp#"
     }
   },
+  "required":[
+    "uid",
+    "status",
+    "last_updated"
+  ],
   "additionalProperties": false
 }

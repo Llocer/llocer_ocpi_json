@@ -11,5 +11,9 @@
       "maxLength": 36
     }
   },
+  "required":[
+    "response_url",
+    "reservation_id"
+  ],
   "additionalProperties": false
 }

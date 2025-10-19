@@ -6,7 +6,7 @@
       "format": "uri"
     },
     "token": {
-		"$ref": "token"
+		"$ref": "token#"
     },
     "location_id": {
       "type": "string",
@@ -29,5 +29,10 @@
         "maxLength": 36
     }
   },
+  "required":[
+    "response_url",
+    "token",
+    "location_id"
+  ],
   "additionalProperties": false
 }

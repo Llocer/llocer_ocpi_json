@@ -21,5 +21,11 @@
         "maxLength": 36
     }
   },
+  "required":[
+    "response_url",
+    "location_id",
+    "evse_uid",
+    "connector_id"
+  ],
   "additionalProperties": false
 }
